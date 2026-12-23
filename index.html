@@ -94,7 +94,8 @@ kbd{display:none;font:700 11px/1 "Segoe UI",Roboto,Arial;color:#fff;background:r
 #ask{position:absolute;left:50%;top:calc(var(--st) + var(--ct) + 12px);transform:translate(-50%,-190%);transition:transform .38s cubic-bezier(.2,.9,.2,1),visibility .38s;visibility:hidden;z-index:9;display:flex;align-items:center;gap:10px;padding:10px 12px;max-width:95vw;background:linear-gradient(180deg,rgba(44,26,70,.98),rgba(14,8,24,.98));border:1px solid var(--ac);border-radius:18px;box-shadow:0 10px 40px rgba(4,0,12,.8),0 0 30px rgba(190,90,220,.35)}#ask.on{transform:translate(-50%,0);visibility:visible}#ask span{font:500 13px/1.3 -apple-system,"Segoe UI",Roboto,Arial;color:#dccff0;min-width:0}#ask b{display:block;font-size:15px;color:#fff}
 .mp.fr{width:min(56vw,560px)}.fr h4{margin:14px 0 7px;font:600 15px/1.1 var(--se);letter-spacing:.06em;color:#e9dcff}.fr .ms p{margin:6px 0;font:500 13px/1.4 -apple-system,"Segoe UI",Roboto,Arial;color:#cdbfe4}.fn{min-height:0;color:#ffb3cf;font:600 13.5px/1.3 -apple-system,"Segoe UI",Roboto,Arial}.rn,.pr{display:flex;align-items:center;gap:11px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1)}.rn>.ic,.pr>.ic{width:38px;height:38px;flex:none}.rn span,.pr span{flex:1;min-width:0;font:500 12.5px/1.3 -apple-system,"Segoe UI",Roboto,Arial;color:#cdbfe4;overflow:hidden;text-overflow:ellipsis}.rn b,.pr b{display:block;font:600 15.5px/1.2 -apple-system,"Segoe UI",Roboto,Arial;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pr b em{font:600 11px/1 "Segoe UI",Arial;font-style:normal;color:var(--ac);margin-left:8px}.pr>u{text-decoration:none;font:600 12.5px/1 "Segoe UI",Arial;color:#a6f0a8}
 .ry{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.rm{text-align:left;color:#fff;border:1px solid rgba(190,150,255,.38);border-top:2px solid var(--ac);background:linear-gradient(180deg,rgba(52,32,84,.86),rgba(16,9,28,.86));padding:10px 11px 9px;min-height:92px;font-family:inherit;touch-action:manipulation}.rm.on{border-color:#fff;box-shadow:0 0 18px rgba(200,110,230,.5)}.rm:active{filter:brightness(1.4)}.rm b{display:block;font:600 16px/1.1 var(--se);letter-spacing:.04em}.rm u{display:block;margin:6px 0 3px;text-decoration:none;font:800 15px/1 "Segoe UI",Roboto,Arial}.rm small{display:block;font:500 11.5px/1.2 "Segoe UI",Arial;color:#c9b9e4}.rf{display:flex;margin-top:6px;min-height:22px}.rf .av{width:22px;height:22px;font-size:11px;margin-right:-6px}.ff form{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 4px;padding:11px;background:rgba(30,18,50,.8);border:1px solid rgba(190,150,255,.4);border-radius:14px}.ff form b{flex-basis:100%;font:600 15px/1.1 var(--se)}.ff input{flex:1 1 130px;height:42px}.ff .bt{height:42px}
-@media (orientation:portrait){.mp.fr~.mn{display:none}#mlog{width:min(58vw,300px)}.mp.fr{width:auto}#ask{width:94vw}#ask span{flex:1}}
+#du{position:absolute;left:50%;top:calc(var(--st) + var(--ct) + 9px);transform:translateX(-50%);width:min(46vw,480px);display:none;align-items:center;gap:10px;pointer-events:none}#du.on{display:flex}.dueling #quest{visibility:hidden}#du>i{flex:none;width:46px;text-align:center;font:italic 700 25px/1 var(--se);text-shadow:0 0 14px #ff5f8f,0 1px 4px #000}.ds{flex:1;min-width:0;display:flex;align-items:center;gap:8px}.ds.r{flex-direction:row-reverse;text-align:right}.ds span{flex:1;min-width:0}.ds b{display:block;font:700 13px/1.1 "Segoe UI",Roboto,Arial;text-shadow:0 1px 4px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ds em{display:block;height:9px;margin-top:4px;background:rgba(8,4,16,.8);border:1px solid rgba(255,255,255,.55);border-radius:3px;overflow:hidden}.ds em u{display:block;height:100%;background:linear-gradient(90deg,#8d2b5c,var(--k));transform-origin:0 50%;transition:transform .12s}.ds.r em u{transform-origin:100% 50%}.ds .av{width:34px;height:34px}.ab0{display:flex;gap:7px}#ask.many{flex-wrap:wrap;justify-content:center}#ask.many span{flex:1 1 60%}#ask.many .ab0{flex-wrap:wrap;justify-content:center}
+@media (orientation:portrait){#du{top:calc(var(--st) + var(--ct) + 128px*var(--u));width:94vw}.mp.fr~.mn{display:none}#mlog{width:min(58vw,300px)}.mp.fr{width:auto}#ask{width:94vw}#ask span{flex:1}}
 </style>
 </head>
 <body>
@@ -113,6 +114,7 @@ kbd{display:none;font:700 11px/1 "Segoe UI",Roboto,Arial;color:#fff;background:r
   <div id="team"></div>
   </div>
   <div id="tags"></div>
+  <div id="du"></div>
   <div id="mt" class="off"><div><button class="mq" id="mcb" aria-label="Чат"><i class="ic" data-i="chat"></i><u></u><kbd>Enter</kbd></button><button class="mq" id="mmb" aria-label="Микрофон"><i class="ic" data-i="mic"></i><kbd>V</kbd></button></div><div id="mlog"></div></div>
   <div id="mark" class="off"><svg viewBox="0 0 26 26"><path d="M13 1l4 8 8 4-8 4-4 8-4-8-8-4 8-4z" fill="#c9a6ff" stroke="#fff"/></svg><span></span></div>
   <div class="b" id="ult"><s></s><i class="ic" data-i="vodka"></i><em><i class="ic" data-i="vodka"></i><u></u></em></div>
@@ -130,7 +132,7 @@ kbd{display:none;font:700 11px/1 "Segoe UI",Roboto,Arial;color:#fff;background:r
   <button id="l13" class="off">13</button><div id="lcard" class="off"></div><div id="lsay" class="off"></div><div id="lgrid" class="off"></div><button id="lskip" class="off">пропустить</button><div id="ltap" class="off">нажми, чтобы продолжить</div><div id="lnote" class="off"></div>
 </div>
 <div id="hit"></div><div id="fade"></div>
-<div id="ttl" class="hud off"><div class="lg"><i></i></div><button id="go">ИГРАТЬ</button><button class="tl" id="tset">Настройки</button><p>тестовая версия 0.9 · лучше со звуком</p></div>
+<div id="ttl" class="hud off"><div class="lg"><i></i></div><button id="go">ИГРАТЬ</button><button class="tl" id="tset">Настройки</button><p>тестовая версия 0.10 · лучше со звуком</p></div>
 <div id="menu"></div>
 <div id="set"></div>
 <div id="chat"><form><input maxlength="180" placeholder="Написать двору" enterkeyhint="send" autocomplete="off"><button class="bt m">Отправить</button><button class="bt" type="button" id="cx" aria-label="Закрыть">✕</button></form><div id="cq"></div><div id="cll"></div></div>
@@ -138,7 +140,7 @@ kbd{display:none;font:700 11px/1 "Segoe UI",Roboto,Arial;color:#fff;background:r
 <div class="pn" id="pn"><div><h2></h2><p></p><span></span></div></div>
 <div id="load"><div class="lg"><i></i></div><div class="bf lb"><div class="bar"><i id="lb"></i></div></div><p id="lt">загружаю Алёну…</p></div>
 <div id="fps"></div>
-<script>window.VER='mxzogrz3';window.GASRV='https://ungainly-enhanced-shepherd.cloudpub.ru';window.onerror=function(m,s,l,c,e){window.__err=(window.__err||[]).concat(m+' @'+l+':'+c);var t=document.getElementById('lt');if(t&&!window.__ok)t.textContent='Не запустилось: '+m;};</script>
-<script type="module" src="game.js?v=mxzogrz3"></script>
+<script>window.VER='mxzp0qog';window.GASRV='https://ungainly-enhanced-shepherd.cloudpub.ru';window.onerror=function(m,s,l,c,e){window.__err=(window.__err||[]).concat(m+' @'+l+':'+c);var t=document.getElementById('lt');if(t&&!window.__ok)t.textContent='Не запустилось: '+m;};</script>
+<script type="module" src="game.js?v=mxzp0qog"></script>
 </body>
 </html>
